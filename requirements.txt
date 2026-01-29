@@ -8,6 +8,7 @@ Pillow>=10.0.0
 
 # GUI and styling
 colorama>=0.4.6
+customtkinter>=5.2.0
 
 # Development and testing
 pytest>=7.4.0
